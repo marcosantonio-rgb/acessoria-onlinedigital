@@ -1,0 +1,9 @@
+SITE GRAPHICS - INSTRUÇÕES
+
+1. Extraia a pasta do ZIP.
+2. Abra index.html no navegador para visualizar.
+3. Publique todos os arquivos mantendo a estrutura de pastas.
+4. As imagens são carregadas de URLs do Unsplash e os recursos Bootstrap/ícones/fontes vêm de CDNs. É necessária conexão com a internet.
+5. Antes de publicar, confirme com a empresa os serviços realmente oferecidos, revise os dados cadastrais e valide juridicamente Política de Privacidade e Termos de Uso.
+6. Se instalar Google Analytics, Google Ads conversion tracking, remarketing, formulário com armazenamento ou cookies adicionais, atualize a política e os mecanismos de consentimento conforme a legislação aplicável.
+7. O formulário atual apenas abre o aplicativo de e-mail do visitante; não grava nem envia dados a um servidor.
